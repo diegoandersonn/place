@@ -58,7 +58,7 @@ export default function App() {
     { label: ui.career, href: '#career' },
     { label: ui.projects, href: '#projects' },
     { label: ui.education, href: '#education' },
-    { label: ui.resume, href: '#resume' }
+    { label: ui.resume, href: t.resumeHref, external: true }
   ];
 
   return (
@@ -75,7 +75,11 @@ export default function App() {
             <div className='header-right'>
               <nav aria-label='Main' className='site-nav'>
                 {nav.map((link) => (
-                  <a key={link.href} href={link.href}>
+                  <a
+                    key={link.href}
+                    href={link.href}
+                    {...(link.external && { target: '_blank', rel: 'noopener noreferrer' })}
+                  >
                     {link.label}
                   </a>
                 ))}
