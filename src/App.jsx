@@ -169,7 +169,6 @@ export default function App() {
 
         <footer className='site-footer'>
           <span>Diego Anderson © {new Date().getFullYear()}</span>
-          <span className='comment'>{ui.footer}</span>
         </footer>
       </div>
     </>

@@ -18,7 +18,7 @@ export const content = {
     resumeHref: '/curriculo-diego-anderson.pdf',
     role: 'Desenvolvedor de Software Fullstack',
     intro: [
-      'Sou um desenvolvedor de sotfware fullstack na Senior Sistemas com quase 2 anos de experiência e formado em Análise e Desenvolvimento de Sistemas pelo IFSC. Sou comunicativo e focado no aprendizado contínuo.',
+      'Sou um desenvolvedor de software fullstack na Senior Sistemas com quase 2 anos de experiência e formado em Análise e Desenvolvimento de Sistemas pelo IFSC. Sou comunicativo e focado no aprendizado contínuo.',
       // '.'
     ],
     ui: {
@@ -33,7 +33,6 @@ export const content = {
       resume: 'currículo',
       resumeText: 'Prefere o currículo em PDF?',
       resumeLink: 'abrir currículo (pdf)',
-      footer: 'baseado em arthurfiorette/place'
     },
     career: [
       {
@@ -83,8 +82,7 @@ export const content = {
     resumeHref: '/resume-diego-anderson.pdf',
     role: 'Fullstack Software Developer',
     intro: [
-      "I'm a fullstack developer at Senior Sistemas with a degree in Systems Analysis and Development from IFSC. I'm communicative and focused on continuous learning.",
-      'I enjoy working in teams and am always looking for new challenges and opportunities to apply and expand my programming skills.'
+      "I'm a fullstack software developer at Senior Sistemas with almost 2 years of experience and a degree in Systems Analysis and Development from IFSC. I'm communicative and focused on continuous learning."
     ],
     ui: {
       skip: 'Skip to content',
@@ -98,7 +96,6 @@ export const content = {
       resume: 'resume',
       resumeText: 'Prefer the PDF version?',
       resumeLink: 'open resume (pdf)',
-      footer: 'based on arthurfiorette/place'
     },
     career: [
       {
