@@ -259,6 +259,23 @@ section {
   margin: 7px 0 0;
 }
 
+.intro-header {
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 2px solid var(--accent-ink);
+  object-fit: cover;
+  object-position: center 30%;
+}
+
 .source-intro .name {
   color: var(--link-ink);
 }
@@ -418,6 +435,8 @@ section {
   .switches {
     left: 0;
     right: auto;
+    flex-wrap: wrap;
+    gap: 4px 20px;
   }
 
   .site-nav {

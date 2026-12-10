@@ -95,12 +95,17 @@ export default function App() {
         <main id='main' className='site-main'>
           <div className='source-body'>
             <Section className='source-intro'>
-              <p className='source-comment'>// {t.handle}</p>
-              <h1>
-                <span className='name'>{t.name}</span>
-                <span className='accent'>.</span>
-              </h1>
-              <p className='source-comment'>{t.role}</p>
+              <div className='intro-header'>
+                <img className='avatar' src='/images/diego.jpg' alt={t.name} width='96' height='96' />
+                <div>
+                  <p className='source-comment'>// {t.handle}</p>
+                  <h1>
+                    <span className='name'>{t.name}</span>
+                    <span className='accent'>.</span>
+                  </h1>
+                  <p className='source-comment'>{t.role}</p>
+                </div>
+              </div>
               {t.intro.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}

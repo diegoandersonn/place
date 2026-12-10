@@ -18,8 +18,8 @@ export const content = {
     resumeHref: '/curriculo-diego-anderson.pdf',
     role: 'Desenvolvedor de Software Fullstack',
     intro: [
-      'Sou um desenvolvedor fullstack na Senior Sistemas e formado em Análise e Desenvolvimento de Sistemas pelo IFSC. Sou comunicativo e focado no aprendizado contínuo.',
-      'Gosto de trabalhar em equipe, estou sempre em busca de novos desafios e de oportunidades para aplicar e expandir meus conhecimentos em programação.'
+      'Sou um desenvolvedor de sotfware fullstack na Senior Sistemas com quase 2 anos de experiência e formado em Análise e Desenvolvimento de Sistemas pelo IFSC. Sou comunicativo e focado no aprendizado contínuo.',
+      // '.'
     ],
     ui: {
       skip: 'Pular para o conteúdo',
