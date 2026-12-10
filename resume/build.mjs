@@ -31,6 +31,8 @@ h2 { margin: 0 0 6pt; font-size: 13pt }
 h3 { font-size: 11pt; margin: 0 0 4pt }
 h3 small { font-size: inherit; font-weight: 400 }
 .institution { color: #555; font-size: 9.5pt }
+.skills { margin: 0; padding-left: 12pt }
+.skills li + li { margin-top: 2pt }
 footer { margin-top: 8pt; text-align: right; color: #666; font-size: 8.5pt }
 `;
 
@@ -55,7 +57,9 @@ function html(r) {
     .join('')}</ul>
 </section>
 <section><h2>${esc(r.projectsName)}</h2>${r.projects.map((p) => `<p>${p}</p>`).join('')}</section>
-<section><h2>${esc(r.skillsName)}</h2><p>${esc(r.skills)}</p></section>
+<section><h2>${esc(r.skillsName)}</h2><ul class="skills">${r.skills
+    .map((s) => `<li><b>${esc(s.area)}:</b> ${esc(s.items)}</li>`)
+    .join('')}</ul></section>
 <section>
   <h2>${esc(r.educationName)}</h2>
   <ul class="entries">${r.education

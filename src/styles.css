@@ -361,6 +361,24 @@ section {
   font-size: 13px;
 }
 
+.skill-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 76ch;
+  color: var(--muted-ink);
+  font-size: 13px;
+}
+
+.skill-list li + li {
+  margin-top: 8px;
+}
+
+.skill-list strong {
+  color: var(--metric-ink);
+  font-weight: 500;
+}
+
 .history-note {
   max-width: 76ch;
   color: var(--muted-ink);

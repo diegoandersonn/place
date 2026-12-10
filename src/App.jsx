@@ -142,12 +142,18 @@ export default function App() {
               </ul>
             </Section>
 
-            <Section id='education' title={ui.education}>
-              <Timeline items={t.education} />
+            <Section id='skills' title={ui.skills}>
+              <ul className='skill-list'>
+                {t.skills.map((skill) => (
+                  <li key={skill.area}>
+                    <strong>{skill.area}:</strong> {skill.items}
+                  </li>
+                ))}
+              </ul>
             </Section>
 
-            <Section title={ui.softSkills}>
-              <p className='history-note'>{t.softSkills.join(' · ')}</p>
+            <Section id='education' title={ui.education}>
+              <Timeline items={t.education} />
             </Section>
 
             <Section id='resume' title={ui.resume}>

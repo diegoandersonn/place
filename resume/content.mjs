@@ -23,8 +23,9 @@ export const resumes = {
         start: 'Set 2025',
         end: 'Atual',
         about: [
-          'Integro a equipe de Contabilidade do ERP, atuando em integrações contábeis e fiscais, processamento de notas fiscais, geração e validação de lotes e lançamentos contábeis e suporte às regras de negócio do sistema.',
-          'Papel de destaque nas features da <b>Reforma Tributária</b>: desenvolvimento da <b>contabilização dos novos impostos</b> e da <b>integração com o Compliance Fiscal</b>.'
+          'Desenvolvo na equipe de Contabilidade do ERP as rotinas de integração contábil dos módulos fiscais e financeiros: escrituração de notas fiscais de entrada e saída, regras de contabilização, geração e validação de lotes e lançamentos contábeis e manutenção das regras de negócio, com análise e correção de inconsistências em produção.',
+          'Atuei de forma central nas features da <b>Reforma Tributária</b>, implementando a <b>contabilização dos novos tributos (IBS, CBS e IS)</b> e a <b>integração do ERP com o Compliance Fiscal</b>.',
+          'Desenvolvi também a funcionalidade de <b>reprocessamento de integrações contábeis travadas</b>, um dos principais gargalos da Controladoria do ERPX, permitindo reintegrar os registros pendentes sem intervenção manual na base e reduzindo os chamados de suporte.'
         ]
       },
       {
@@ -38,10 +39,18 @@ export const resumes = {
     ],
     projectsName: 'Projetos',
     projects: [
-      'TCC (projeto integrador) do IFSC, com mais 2 colegas: website para a <b>Exata Administração de Bens</b>, imobiliária de Santos, com <b>Node.js e MongoDB</b> no backend e <b>Next.js</b> no frontend.'
+      'TCC (projeto integrador) do IFSC, com mais 2 colegas: website para a <a href="https://github.com/diegoandersonn/exata-frontend"><b>Exata Administração de Bens</b></a>, imobiliária de Santos, com <b>Node.js e MongoDB</b> no backend e <b>Next.js</b> no frontend.'
     ],
-    skillsName: 'Soft skills',
-    skills: 'Comunicação, colaboração em equipe e foco em desenvolvimento contínuo.',
+    skillsName: 'Habilidades',
+    skills: [
+      { area: 'Front-end', items: 'React, Next.js, JavaScript, TypeScript, Vite, Angular, HTML, CSS' },
+      { area: 'Back-end', items: 'Java, Spring, Node.js, APIs REST, PostgreSQL, MongoDB, SQL, mensageria com RabbitMQ' },
+      { area: 'ERP e domínio fiscal-contábil', items: 'integração contábil e fiscal, escrituração de notas fiscais, regras de contabilização, lotes e lançamentos contábeis, Reforma Tributária (IBS, CBS e IS), integração com o Compliance Fiscal, reprocessamento de integrações' },
+      { area: 'Arquitetura e plataforma', items: 'microsserviços, Kubernetes, Argo CD, arquitetura orientada a eventos, multi-tenant' },
+      { area: 'IA aplicada', items: 'desenvolvimento assistido por IA (Claude Code), agentes e MCP (Model Context Protocol)' },
+      { area: 'Qualidade', items: 'code review, SonarQube, análise de logs, sustentação em produção' },
+      { area: 'Práticas', items: 'Git, GitHub, Azure DevOps, metodologias ágeis, trabalho em equipe' }
+    ],
     educationName: 'Formação',
     education: [
       {
@@ -68,8 +77,9 @@ export const resumes = {
         start: 'Sep 2025',
         end: 'Present',
         about: [
-          "Member of the ERP Accounting team, working on accounting and tax integrations, invoice processing, generation and validation of accounting batches and entries, and supporting the system's business rules.",
-          'Key role in the <b>Brazilian Tax Reform</b> features: built the <b>accounting of the new taxes</b> and the <b>integration with Tax Compliance</b>.'
+          'On the ERP Accounting team, I develop the accounting integration routines for the tax and financial modules: bookkeeping of inbound and outbound invoices, accounting posting rules, generation and validation of accounting batches and journal entries, and business rule maintenance, including analysis and fixing of production issues.',
+          'Played a central role in the <b>Brazilian Tax Reform</b> features, implementing the <b>accounting of the new taxes (IBS, CBS and IS)</b> and the <b>integration between the ERP and Tax Compliance</b>.',
+          'I also built the <b>reprocessing feature for stuck accounting integrations</b>, one of the main bottlenecks of the ERPX Controlling module, allowing pending records to be reintegrated without manual database intervention and reducing support tickets.'
         ]
       },
       {
@@ -83,10 +93,18 @@ export const resumes = {
     ],
     projectsName: 'Projects',
     projects: [
-      'IFSC capstone project, with 2 classmates: a website for <b>Exata Administração de Bens</b>, a real estate agency in Santos, using <b>Node.js and MongoDB</b> on the backend and <b>Next.js</b> on the frontend.'
+      'IFSC capstone project, with 2 classmates: a website for <a href="https://github.com/diegoandersonn/exata-frontend"><b>Exata Administração de Bens</b></a>, a real estate agency in Santos, using <b>Node.js and MongoDB</b> on the backend and <b>Next.js</b> on the frontend.'
     ],
-    skillsName: 'Soft skills',
-    skills: 'Communication, teamwork and focus on continuous growth.',
+    skillsName: 'Skills',
+    skills: [
+      { area: 'Front-end', items: 'React, Next.js, JavaScript, TypeScript, Vite, Angular, HTML, CSS' },
+      { area: 'Back-end', items: 'Java, Spring, Node.js, REST APIs, PostgreSQL, MongoDB, SQL, RabbitMQ messaging' },
+      { area: 'ERP and tax-accounting domain', items: 'accounting and tax integration, invoice bookkeeping, accounting posting rules, accounting batches and journal entries, Brazilian Tax Reform (IBS, CBS and IS), Tax Compliance integration, integration reprocessing' },
+      { area: 'Architecture and platform', items: 'microservices, Kubernetes, Argo CD, event-driven architecture, multi-tenant' },
+      { area: 'Applied AI', items: 'AI-assisted development (Claude Code), agents and MCP (Model Context Protocol)' },
+      { area: 'Quality', items: 'code review, SonarQube, log analysis, production support' },
+      { area: 'Practices', items: 'Git, GitHub, Azure DevOps, agile methodologies, teamwork' }
+    ],
     educationName: 'Education',
     education: [
       {
